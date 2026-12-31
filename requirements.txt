@@ -1,0 +1,6 @@
+agno
+google-genai
+ddgs
+python-dotenv
+sqlalchemy
+pytest
